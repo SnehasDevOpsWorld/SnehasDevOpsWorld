@@ -49,8 +49,3 @@ I specialize in architecting secure, automated CI/CD pipelines, containerizing a
 
 ---
 
-### 📊 GitHub Activity
-###<div align="center">
-  ###<img src="https://github-readme-stats.vercel.app/api?username=SnehasDevOpsWorld&show_icons=true&theme=radical&count_private=true" alt="GitHub Stats" />
-  ###<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=SnehasDevOpsWorld&layout=compact&theme=radical" alt="Top Languages" />
-####</div>
